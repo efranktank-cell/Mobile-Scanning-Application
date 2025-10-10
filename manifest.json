@@ -1,0 +1,18 @@
+{
+  "name": "AI Real World Projector - Mobile",
+  "short_name": "AI Projector",
+  "description": "An application to capture video frames, generate a simulated depth map, and project images onto surfaces within the frame using AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111827",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

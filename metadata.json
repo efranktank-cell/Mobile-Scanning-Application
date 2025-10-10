@@ -1,0 +1,7 @@
+{
+  "name": "AI Real World Projector - Mobile",
+  "description": "An application to capture video frames, generate a simulated depth map, and project images onto surfaces within the frame using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
